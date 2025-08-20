@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plantilla de Análisis: Auditoría de Tarea</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- Librería para generar PDF -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js" xintegrity="sha512-GsLlZN/3F2ErC5ifS5QtgpiJtWd43JWSuIgh7mbzZ8zBps+dvLusV+eNQATqgA/HdeKFVgA5v3S/cIrLF7QnIg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        textarea {
+            transition: border-color 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+        }
+        textarea:focus {
+            border-color: #0d9488; /* Teal-600 */
+            box-shadow: 0 0 0 3px rgba(13, 148, 136, 0.2);
+            outline: none;
+        }
+        /* Style for printing */
+        @media print {
+            .no-print {
+                display: none !important;
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+    <div id="content-to-export" class="container mx-auto p-4 md:p-8 max-w-4xl">
+        <!-- Header -->
+        <header class="text-center mb-8">
+            <h1 class="text-3xl md:text-4xl font-bold text-teal-800">Ejercicio de Análisis: Auditoría de una Tarea</h1>
+            <p class="text-md md:text-lg text-gray-600 mt-2">Completa esta plantilla para analizar la tarea de evaluación según las 5 dimensiones de Gulikers.</p>
+        </header>
+
+        <!-- Task Description Box -->
+        <div class="bg-white p-6 rounded-2xl shadow-lg border border-gray-200 mb-8">
+            <h2 class="text-xl font-bold text-teal-700 mb-3">Tarea a Analizar: "Ensayo Final para Sociología del Arte"</h2>
+            <blockquote class="text-gray-600 border-l-4 border-teal-500 pl-4 italic">
+                Al final del semestre, los estudiantes deben entregar un ensayo de 2,500 palabras. Deben elegir una de tres preguntas predefinidas por el profesor. El ensayo debe analizar una obra de arte específica utilizando dos de las teorías sociológicas vistas en clase. Se espera que los estudiantes utilicen un mínimo de 8 fuentes académicas de la bibliografía del curso. El trabajo es individual, se entrega en formato PDF a través de la plataforma virtual y es calificado por el profesor, quien devuelve una nota numérica y un párrafo de comentarios generales.
+            </blockquote>
+        </div>
+
+        <!-- Analysis Template -->
+        <div class="bg-white p-6 rounded-2xl shadow-lg">
+            <h2 class="text-2xl font-bold text-center mb-6">Plantilla de Análisis</h2>
+            <div class="space-y-8">
+
+                <!-- Dimension 1: La Tarea -->
+                <div>
+                    <h3 class="text-lg font-semibold text-gray-800 mb-2">1. Dimensión: La Tarea</h3>
+                    <p class="text-sm text-gray-500 mb-3">Analiza la complejidad, estructura y el nivel de pensamiento que exige la actividad.</p>
+                    <textarea class="w-full h-32 p-3 border border-gray-300 rounded-md focus:ring-2 focus:ring-teal-500" placeholder="Escribe aquí tu análisis sobre la complejidad de la tarea..."></textarea>
+                </div>
+
+                <!-- Dimension 2: El Contexto Físico -->
+                <div>
+                    <h3 class="text-lg font-semibold text-gray-800 mb-2">2. Dimensión: El Contexto Físico</h3>
+                    <p class="text-sm text-gray-500 mb-3">Evalúa el entorno, las herramientas y los recursos disponibles para el estudiante.</p>
+                    <textarea class="w-full h-32 p-3 border border-gray-300 rounded-md focus:ring-2 focus:ring-teal-500" placeholder="Escribe aquí tu análisis sobre el entorno y las herramientas..."></textarea>
+                </div>
+
+                <!-- Dimension 3: El Contexto Social -->
+                <div>
+                    <h3 class="text-lg font-semibold text-gray-800 mb-2">3. Dimensión: El Contexto Social</h3>
+                    <p class="text-sm text-gray-500 mb-3">Considera las interacciones humanas. ¿Es una tarea individual o colaborativa? ¿Interactúa con una audiencia?</p>
+                    <textarea class="w-full h-32 p-3 border border-gray-300 rounded-md focus:ring-2 focus:ring-teal-500" placeholder="Escribe aquí tu análisis sobre la dinámica social de la tarea..."></textarea>
+                </div>
+
+                <!-- Dimension 4: La Forma del Producto -->
+                <div>
+                    <h3 class="text-lg font-semibold text-gray-800 mb-2">4. Dimensión: La Forma del Producto/Evidencia</h3>
+                    <p class="text-sm text-gray-500 mb-3">Analiza el resultado final. ¿Es un artefacto académico o se asemeja a un producto profesional real?</p>
+                    <textarea class="w-full h-32 p-3 border border-gray-300 rounded-md focus:ring-2 focus:ring-teal-500" placeholder="Escribe aquí tu análisis sobre el producto final entregado..."></textarea>
+                </div>
+
+                <!-- Dimension 5: Los Criterios y Estándares -->
+                <div>
+                    <h3 class="text-lg font-semibold text-gray-800 mb-2">5. Dimensión: Los Criterios y Estándares</h3>
+                    <p class="text-sm text-gray-500 mb-3">Evalúa cómo se juzga la calidad. ¿Son los criterios transparentes, multidimensionales y conocidos por el estudiante?</p>
+                    <textarea class="w-full h-32 p-3 border border-gray-300 rounded-md" placeholder="Escribe aquí tu análisis sobre los criterios de evaluación..."></textarea>
+                </div>
+
+            </div>
+        </div>
+        
+        <!-- Export Button -->
+        <div class="mt-8 text-center no-print">
+            <button id="export-pdf-button" class="bg-teal-600 text-white font-semibold py-3 px-8 rounded-lg hover:bg-teal-700 transition-colors shadow-md">
+                Exportar Análisis a PDF
+            </button>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const exportButton = document.getElementById('export-pdf-button');
+
+            function exportToPDF() {
+                const element = document.getElementById('content-to-export');
+                const filename = 'Analisis_Sociologia_del_Arte.pdf';
+
+                // Clone the element to preserve the text in textareas for the PDF
+                const elementToExport = element.cloneNode(true);
+                const textareas = element.querySelectorAll('textarea');
+                const clonedTextareas = elementToExport.querySelectorAll('textarea');
+
+                // Replace textareas with divs containing their content for better PDF rendering
+                clonedTextareas.forEach((textarea, index) => {
+                    const contentDiv = document.createElement('div');
+                    contentDiv.innerHTML = textareas[index].value.replace(/\n/g, '<br>');
+                    contentDiv.className = 'w-full h-32 p-3 border border-gray-200 rounded-md bg-gray-50';
+                    textarea.parentNode.replaceChild(contentDiv, textarea);
+                });
+
+                const opt = {
+                  margin:       0.5,
+                  filename:     filename,
+                  image:        { type: 'jpeg', quality: 0.98 },
+                  html2canvas:  { scale: 2, useCORS: true },
+                  jsPDF:        { unit: 'in', format: 'letter', orientation: 'portrait' }
+                };
+
+                // Hide the button in the cloned element before generating PDF
+                elementToExport.querySelector('.no-print').style.display = 'none';
+
+                html2pdf().from(elementToExport).set(opt).save();
+            }
+
+            exportButton.addEventListener('click', exportToPDF);
+        });
+    </script>
+</body>
+</html>
